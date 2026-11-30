@@ -602,6 +602,7 @@ ko:
     invalid_standard_number: Canceled/invalid standard number or code
     inventory: Inventory
     inventory_item: Inventory item
+    inventory_items: Inventory items
     inventory_number: Inventory number
     inventory_source: Inventory source
     isbn: ISBN
