@@ -602,6 +602,7 @@ ca:
     invalid_standard_number: Número o codi estàndard cancel·lat/invàlid
     inventory: Inventari
     inventory_item: Exemplar de l'inventari
+    inventory_items: Inventory items
     inventory_number: Número d'inventari
     inventory_source: Font de l'inventari
     isbn: ISBN

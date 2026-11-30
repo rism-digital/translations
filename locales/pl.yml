@@ -602,6 +602,7 @@ pl:
     invalid_standard_number: Anulowany/nieważny numer standardowy lub kod
     inventory: Inwentarz
     inventory_item: Indywidualny wpis pozycji w inwentarzu
+    inventory_items: Inventory items
     inventory_number: Numer inwentarzowy
     inventory_source: Źródło inwentarz
     isbn: ISBN
