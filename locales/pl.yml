@@ -415,6 +415,7 @@ pl:
     content_type: Typ zawartości
     contents_note: Uwaga do zawartości
     contributor: Kontrybutor
+    contributing_project_record_id: Contributing project record ID
     control_fields: Pola kontrolne
     control_number_identifier: Identyfikator numeru kontrolnego
     control_subfield: Podpole sterowania
